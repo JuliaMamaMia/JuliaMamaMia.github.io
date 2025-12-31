@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Проекты — Юлия Негру</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container header">
+    <div>
+      <h1>Проекты</h1>
+      <p class="subtitle">Кейсы оформлены под Data Analyst: задача → подход → результат.</p>
+      <div class="buttons">
+        <a class="btn secondary" href="index.html">← На главную</a>
+        <a class="btn" href="https://github.com/JuliaMamaMia/portfolio">Открыть portfolio</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="list" id="sql">
+      <h2>SQL / PostgreSQL / PostGIS</h2>
+      <div class="card">
+        <h3>SQL: PostgreSQL analytics (PostGIS + оконные функции)</h3>
+        <p>Набор кейсов: гео‑анализ (Moscow), “Kremlins”, аналитика продаж/клиентов, сегментация NTILE.</p>
+        <div class="links">
+          <a href="https://github.com/JuliaMamaMia/sql-postgresql-analytics">Repo</a>
+        </div>
+      </div>
+    </section>
+    <section class="list" id="eda">
+      <h2>EDA · сегментация · прогнозирование</h2>
+      <div class="card">
+        <h3>Customer Behavior Analytics & Revenue Forecasting</h3>
+        <p>Предобработка → гипотезы → RFM‑сегментация → прогноз выручки (ETS).</p>
+        <div class="links">
+          <a href="https://github.com/JuliaMamaMia/eda-customer-behavior-forecasting">Repo</a>
+          <a href="https://github.com/JuliaMamaMia/eda-customer-behavior-forecasting/blob/main/reports/insights.md">Report</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="list" id="elt">
+      <h2>ELT</h2>
+      <div class="card">
+        <h3>ELT Mini Pipeline (шаблон)</h3>
+        <p>raw → staging → marts + проверки качества данных (структура уже готова).</p>
+        <div class="links">
+          <a href="https://github.com/JuliaMamaMia/elt-mini-pipeline">Repo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="list" id="ab">
+      <h2>A/B‑тесты (в процессе)</h2>
+      <div class="card">
+        <h3>A/B Test case (шаблон)</h3>
+        <p>Оформление под продуктовую аналитику: эффект, CI, рекомендация.</p>
+        <div class="links">
+          <a href="https://github.com/JuliaMamaMia/ab-test-case">Repo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="list" id="ml">
+      <h2>ML (основы)</h2>
+      <div class="card">
+        <h3>ML Foundations Notes</h3>
+        <p>Метрики (ROC/AUC/F1, MAE/RMSE), временные ряды/AR, базовые подходы к моделям.</p>
+        <div class="links">
+          <a href="https://github.com/JuliaMamaMia/ml-foundations-notes">Repo</a>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="list" id="htmlcss">
+      <h2>HTML/CSS</h2>
+      <div class="card">
+        <h3>3 учебных лендинга (GitHub Pages)</h3>
+        <p>Оно тебе надо · Надо сделать идеально · Посмотри в окно</p>
+        <div class="links">
+          <a href="https://github.com/JuliaMamaMia/html-css-projects">Repo</a>
+          <a href="https://JuliaMamaMia.github.io/html-css-projects/">Demo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="strip">
+      <h2>Как это читается нанимающим</h2>
+      <ul>
+        <li>В каждом репозитории — TL;DR + результаты и артефакты.</li>
+        <li>Структура репо одинакова: быстро найти SQL/ноутбук/отчёт.</li>
+        <li>Процесс через Issues/Project board — как Jira.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="y"></span> Юлия Негру · Data Analyst</p>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
